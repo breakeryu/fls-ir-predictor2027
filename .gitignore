@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Raw benchmark images/annotations (download from official links; do not commit raw images)
+data/
+
+# Keep derived 5-D scalar feature caches tracked for out-of-the-box reproduction
+!data_cache/
+!data_cache_nudt/
+
+# Generated experiment outputs (recreated by reproduce_all.py)
+results/tables/*.npz
+results/models/*.npz
+
+.DS_Store
+Thumbs.db

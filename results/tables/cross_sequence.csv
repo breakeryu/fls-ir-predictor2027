@@ -1,0 +1,7 @@
+held_out,rules,val_pooled,test_transfer,test_inseq,persistence,params
+data1,510,0.8539,0.63269,0.22434,0.22393,"r=0.6,sigma=cluster,a=1.6,ridge=1.0"
+data4,427,0.72371,0.87812,0.75496,0.83926,"r=0.6,sigma=cluster,a=1.6,ridge=1.0"
+data7,160,0.68859,2.04315,1.60966,2.08878,"r=1.0,sigma=cluster,a=1.6,ridge=1.0"
+data14,375,1.01128,0.53332,0.26378,0.26373,"r=0.6,sigma=cluster,a=1.6,ridge=1.0"
+data19,218,0.78275,1.53288,1.24327,1.51496,"r=1.0,sigma=cluster,a=1.6,ridge=1.0"
+data22,380,0.82775,0.69842,0.60735,0.60737,"r=0.6,sigma=cluster,a=1.6,ridge=1.0"

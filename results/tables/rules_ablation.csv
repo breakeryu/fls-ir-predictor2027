@@ -1,0 +1,25 @@
+seq,variant,label,rules,test_mean
+data1,cluster+LS,Cluster + LS (offline),60,0.22434
+data1,cluster+mean,Cluster + mean,60,0.35928
+data1,grid+LS,Grid + LS,243,0.22412
+data1,sample+LS,One rule/sample,300,0.224
+data4,cluster+LS,Cluster + LS (offline),258,0.83959
+data4,cluster+mean,Cluster + mean,258,1.08974
+data4,grid+LS,Grid + LS,243,0.83953
+data4,sample+LS,One rule/sample,300,0.83946
+data7,cluster+LS,Cluster + LS (offline),68,1.60966
+data7,cluster+mean,Cluster + mean,68,2.91033
+data7,grid+LS,Grid + LS,243,1.56526
+data7,sample+LS,One rule/sample,300,1.82176
+data14,cluster+LS,Cluster + LS (offline),266,0.26378
+data14,cluster+mean,Cluster + mean,266,0.34838
+data14,grid+LS,Grid + LS,243,0.26377
+data14,sample+LS,One rule/sample,300,0.26377
+data19,cluster+LS,Cluster + LS (offline),32,1.70824
+data19,cluster+mean,Cluster + mean,32,6.55238
+data19,grid+LS,Grid + LS,243,1.23251
+data19,sample+LS,One rule/sample,300,1.52102
+data22,cluster+LS,Cluster + LS (offline),263,0.60735
+data22,cluster+mean,Cluster + mean,263,0.60483
+data22,grid+LS,Grid + LS,243,0.60738
+data22,sample+LS,One rule/sample,300,0.60738

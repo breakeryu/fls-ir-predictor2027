@@ -1,0 +1,5 @@
+numpy>=1.24.0
+Pillow>=9.5.0
+matplotlib>=3.7.0
+# Optional: required only for live UART evaluation on an Arduino UNO board
+# pyserial>=3.5

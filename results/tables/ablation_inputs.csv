@@ -1,0 +1,19 @@
+seq,inputs,label,dim,rules,use_online,test_off,test_on
+data1,motion,Motion only (2-D),2,9,False,0.22636,0.22636
+data1,appearance,Appearance only (3-D),3,58,False,0.22433,0.22433
+data1,full,All five inputs,5,60,False,0.22434,0.22434
+data4,motion,Motion only (2-D),2,10,True,0.84577,0.76621
+data4,appearance,Appearance only (3-D),3,125,True,0.84048,0.81693
+data4,full,All five inputs,5,258,True,0.83959,0.75496
+data7,motion,Motion only (2-D),2,12,False,1.65043,1.65043
+data7,appearance,Appearance only (3-D),3,18,False,2.01165,2.01165
+data7,full,All five inputs,5,68,False,1.60966,1.60966
+data14,motion,Motion only (2-D),2,36,False,0.26418,0.26418
+data14,appearance,Appearance only (3-D),3,216,False,0.26383,0.26383
+data14,full,All five inputs,5,266,False,0.26378,0.26378
+data19,motion,Motion only (2-D),2,13,True,1.3818,1.32
+data19,appearance,Appearance only (3-D),3,27,False,1.51963,1.51963
+data19,full,All five inputs,5,32,True,1.70824,1.24327
+data22,motion,Motion only (2-D),2,14,False,0.60757,0.60757
+data22,appearance,Appearance only (3-D),3,191,False,0.60738,0.60738
+data22,full,All five inputs,5,263,False,0.60735,0.60735
